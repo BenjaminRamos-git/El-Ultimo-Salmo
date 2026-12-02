@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Último Salmo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hud">
+  <div id="crosshair"></div>
+  <div id="info">Zombis eliminados: <b id="kills">0/0</b><br>Zona de extracción: <b id="dist">--</b> m</div>
+  <div id="ammo"><div id="wname">PISTOLA</div><div id="acount">0</div><div id="slots">[1] Pistola &nbsp; [2] Escopeta</div></div>
+  <div id="toast"></div>
+  <div id="jefe"><div id="jefe-nombre">ZOMBI JEFE</div><div id="jefe-barra"><div id="jefe-vida"></div></div></div>
+</div>
+<div id="crt"></div>
+<div id="menu">
+  <div id="menu-niebla"></div>
+  <section id="pantalla-principal" class="pantalla activa">
+    <div class="cruz">✝</div>
+    <h1 class="titulo">EL ÚLTIMO <span>SALMO</span></h1>
+    <p class="sub">Capítulo 01 — Zona de contención</p>
+    <button id="btn-jugar" class="btn" disabled>CARGANDO…</button>
+    <button id="btn-controles" class="btn">CONTROLES</button>
+    <button id="btn-capitulos" class="btn" style="display:none;">CAPÍTULOS</button>
+    <p id="menu-aviso"></p>
+  </section>
+  <section id="pantalla-controles" class="pantalla">
+    <h2 class="encabezado">CONTROLES</h2>
+    <ul class="controles">
+      <li><b>W A S D</b> mover</li>
+      <li><b>MOUSE</b> apuntar</li>
+      <li><b>CLIC</b> disparar (un disparo por clic)</li>
+      <li><b>1 / 2</b> cambiar de arma</li>
+      <li><b>ESC</b> pausa</li>
+    </ul>
+    <p class="consejo">Algunas criaturas solo mueren con munición pesada.<br>Cada puerta que atraviesas despierta a más infectados.<br>Cruza el laberinto, derrota a lo que te espera al final y llega a la extracción.</p>
+    <button id="btn-volver" class="btn">VOLVER</button>
+  </section>
+  <div id="pantalla-capitulos" class="pantalla">
+  <h2 class="encabezado">SELECCIONAR CAPÍTULO</h2>
+  <button class="btn btn-cap" data-nivel="1">CAPÍTULO 01 — ZONA DE CONTENCIÓN</button>
+  <button class="btn btn-cap" data-nivel="2">CAPÍTULO 02 — MAR DE LOS CONDENADOS</button>
+  <button class="btn btn-cap" data-nivel="3">CAPÍTULO 03 — EL PUEBLO DE LOS OLVIDADOS</button>
+  <button class="btn btn-cap" data-nivel="4">CAPÍTULO 04 — LA IGLESIA DEL PRÍNCIPE DEMONIO</button>
+  <button id="btn-volver-capitulos" class="btn">VOLVER</button>
+</div>
+  <section id="pantalla-historia" class="pantalla">
+    <h2 id="historia-titulo" class="encabezado"></h2>
+    <div id="historia-texto"></div>
+    <p class="pista">clic sobre el texto para mostrarlo completo</p>
+    <button id="btn-historia" class="btn">CONTINUAR</button>
+  </section>
+  <section id="pantalla-continuara" class="pantalla">
+    <div class="cruz">✝</div>
+    <h1 class="titulo fin">OPERACIÓN TERMINADA</h1>
+    <p id="continuara-stats"></p>
+    <button id="btn-reiniciar" class="btn">VOLVER AL MENÚ</button>
+  </section>
+</div>
+<div id="overlay">
+  <h1 id="oh1">EL ÚLTIMO SALMO</h1>
+  <p id="omsg">Cargando modelos…</p>
+  <p class="small">W A S D mover · Mouse apuntar · Clic disparar (un disparo por clic) · 1 / 2 cambiar arma<br>Los zombis rápidos solo mueren con la escopeta · Cada puerta atravesada trae más zombis<br>Cruza el laberinto, derrota al jefe y activa la extracción</p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/utils/SkeletonUtils.js"></script>
+<script src="js/config.js"></script>
+<script src="js/level.js"></script>
+<script src="js/weapons.js"></script>
+<script src="js/zombies.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/props.js"></script>
+<script src="js/nivel2.js"></script>
+<script src="js/cangrejo.js"></script>
+<script src="js/nivel3.js"></script>
+<script src="js/nivel4.js"></script>
+<script src="js/historia.js"></script>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
